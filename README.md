@@ -5,7 +5,7 @@ Create brand awareness
 Drive visits to the physical store
 Increase online holiday sales by 3 percent
 
-To help achieve their goal, they’ve enlisted the help of Good Mercury Marketing—the digital marketing and e-commerce agency where you work as an entry-level employee—to create a digital marketing strategy plan. 
+To help achieve their goal, they’ve enlisted the help of Good Mercury Marketing—the digital marketing and e-commerce agency where you work as an employee—to create a digital marketing strategy plan. 
 
 The key details of the plan are listed below:
 
